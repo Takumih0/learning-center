@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>State College — Учебный центр</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <img src="images/xs7.jpg" alt="Logo" class="logo-img">
+                <span>State College</span>
+            </div>
+            <nav class="nav">
+                <a href="#home">Главная</a>
+                <a href="#about">О нас</a>
+                <a href="#directions">Направления</a>
+                <a href="#schedule">Расписание</a>
+                <a href="#news">Новости</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-logo">
+                <img src="images/xs7.jpg" alt="State College">
+            </div>
+            <h1>State College</h1>
+            <p class="hero-subtitle">LEARNING CENTER</p>
+            <p class="hero-tagline">Характер успеха</p>
+        </div>
+        <div class="hero-cards">
+            <div class="container hero-cards-inner">
+                <div class="hero-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Направления</h3>
+                    <p>Более 20 направлений обучения для студентов всех уровней подготовки</p>
+                </div>
+                <div class="hero-card">
+                    <i class="fas fa-school"></i>
+                    <h3>Наш кампус</h3>
+                    <p>Современные аудитории, лаборатории и библиотека с электронными ресурсами</p>
+                </div>
+                <div class="hero-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Программы</h3>
+                    <p>Гибкие программы обучения с возможностью дистанционного формата</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-inner">
+            <div class="about-text">
+                <p class="section-label">О НАШЕМ ЦЕНТРЕ</p>
+                <h2>State College</h2>
+                <p>State College — современный учебный центр, предоставляющий качественное образование в различных сферах. Мы объединяем опытных преподавателей, современные методики обучения и комфортную среду для развития каждого студента.</p>
+                <p>Наш центр работает с 2010 года и за это время выпустил более 5000 специалистов, которые успешно работают в ведущих компаниях страны. Мы гордимся нашими выпускниками и их достижениями.</p>
+                <p>Мы предлагаем гибкий график обучения, индивидуальные программы и поддержку на каждом этапе образовательного пути.</p>
+            </div>
+            <div class="about-image">
+                <img src="images/xs2.jpg" alt="Студент">
+            </div>
+        </div>
+    </section>
+
+    <!-- Directions Section -->
+    <section class="directions" id="directions">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">НАПРАВЛЕНИЯ ОБУЧЕНИЯ</p>
+                <h2>Выберите своё направление</h2>
+            </div>
+            <div class="directions-grid">
+                <div class="direction-card">
+                    <img src="images/xs3.jpg" alt="IT">
+                    <div class="direction-card-content">
+                        <span class="direction-tag">Популярное</span>
+                        <h3>Информационные технологии</h3>
+                        <p>Программирование, веб-разработка, базы данных, кибербезопасность</p>
+                        <a href="#" class="btn-read">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="direction-card">
+                    <img src="images/xs4.jpg" alt="Дизайн">
+                    <div class="direction-card-content">
+                        <span class="direction-tag">Новое</span>
+                        <h3>Графический дизайн</h3>
+                        <p>UI/UX дизайн, брендинг, иллюстрация, motion-дизайн</p>
+                        <a href="#" class="btn-read">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="direction-card">
+                    <img src="images/xs5.jpg" alt="Маркетинг">
+                    <div class="direction-card-content">
+                        <span class="direction-tag">Топ</span>
+                        <h3>Маркетинг и реклама</h3>
+                        <p>SMM, контекстная реклама, аналитика, стратегия продвижения</p>
+                        <a href="#" class="btn-read">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="direction-card">
+                    <img src="images/xs6.jpg" alt="Менеджмент">
+                    <div class="direction-card-content">
+                        <span class="direction-tag">Классика</span>
+                        <h3>Менеджмент</h3>
+                        <p>Управление проектами, лидерство, бизнес-аналитика</p>
+                        <a href="#" class="btn-read">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">РАСПИСАНИЕ</p>
+                <h2>Ближайшие курсы</h2>
+            </div>
+            <div class="schedule-grid">
+                <div class="schedule-card">
+                    <div class="schedule-card-left">
+                        <span class="schedule-date">15.12.2026</span>
+                        <h3>Основы веб-разработки</h3>
+                        <p>HTML, CSS, JavaScript для начинающих. Длительность: 3 месяца.</p>
+                    </div>
+                    <a href="#" class="btn-register">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="schedule-card">
+                    <div class="schedule-card-left">
+                        <span class="schedule-date">20.12.2026</span>
+                        <h3>Python для анализа данных</h3>
+                        <p>Pandas, NumPy, визуализация данных. Длительность: 2 месяца.</p>
+                    </div>
+                    <a href="#" class="btn-register">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="schedule-card">
+                    <div class="schedule-card-left">
+                        <span class="schedule-date">10.01.2027</span>
+                        <h3>UI/UX Дизайн</h3>
+                        <p>Figma, прототипирование, пользовательские исследования. Длительность: 4 месяца.</p>
+                    </div>
+                    <a href="#" class="btn-register">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="schedule-card">
+                    <div class="schedule-card-left">
+                        <span class="schedule-date">15.01.2027</span>
+                        <h3>SMM-менеджер</h3>
+                        <p>Продвижение в социальных сетях, контент-стратегия. Длительность: 2 месяца.</p>
+                    </div>
+                    <a href="#" class="btn-register">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news" id="news">
+        <div class="news-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">НОВОСТИ</p>
+                <h2>Communication Center | For You Page</h2>
+                <p>Следите за последними событиями нашего учебного центра</p>
+            </div>
+            <div class="news-grid">
+                <div class="news-card news-card-large">
+                    <img src="images/xs1.jpg" alt="News">
+                    <div class="news-card-content">
+                        <span class="news-tag">HOT | СЕГОДНЯ</span>
+                        <h3>Открыт набор на весенний семестр 2027</h3>
+                        <p>Приглашаем всех желающих записаться на новые курсы. Количество мест ограничено.</p>
+                        <a href="#" class="btn-read">Читать далее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <img src="images/xs3.jpg" alt="News">
+                    <div class="news-card-content">
+                        <span class="news-tag">HOT | СЕГОДНЯ</span>
+                        <h3>Хакатон для студентов IT-направления</h3>
+                        <p>48 часов кодинга, менторы из индустрии и ценные призы.</p>
+                        <a href="#" class="btn-read">Читать далее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <img src="images/xs5.jpg" alt="News">
+                    <div class="news-card-content">
+                        <span class="news-tag">HOT | СЕГОДНЯ</span>
+                        <h3>День открытых дверей</h3>
+                        <p>Приходите познакомиться с преподавателями и посмотреть аудитории.</p>
+                        <a href="#" class="btn-read">Читать далее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-sidebar">
+                    <div class="news-sidebar-card">
+                        <h4>Прямой эфир</h4>
+                        <p>Смотрите трансляцию открытого урока по веб-дизайну</p>
+                        <a href="#" class="btn-small">Смотреть</a>
+                    </div>
+                    <div class="calendar-widget">
+                        <div class="calendar-header">
+                            <button>&lt;</button>
+                            <span>Ноябрь 2026</span>
+                            <button>&gt;</button>
+                        </div>
+                        <div class="calendar-body">
+                            <div class="calendar-days">
+                                <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+                            </div>
+                            <div class="calendar-dates">
+                                <span class="muted">26</span><span class="muted">27</span><span class="muted">28</span><span class="muted">29</span><span class="muted">30</span><span class="muted">31</span><span>1</span>
+                                <span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span>
+                                <span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span>
+                                <span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span>
+                                <span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span class="active">28</span><span>29</span>
+                                <span>30</span><span class="muted">1</span><span class="muted">2</span><span class="muted">3</span><span class="muted">4</span><span class="muted">5</span><span class="muted">6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-card">
+                <span class="cta-tag">ИНФО | НОЯБРЬ 2026</span>
+                <h2>ПРИСОЕДИНЯЙТЕСЬ!</h2>
+                <p>Приветствуем новых студентов</p>
+                <a href="#" class="btn-cta">Регистрация <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacts">
+        <div class="container footer-inner">
+            <div class="footer-logo">
+                <img src="images/xs7.jpg" alt="Logo">
+                <p>State College</p>
+                <p class="footer-tagline">Учебный центр</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p><i class="fas fa-phone"></i> +7 (800) 123-45-67</p>
+                <p><i class="fas fa-envelope"></i> info@statecollege.ru</p>
+                <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Учебная, 1</p>
+                <p><i class="fas fa-clock"></i> Пн-Пт: 9:00 - 20:00</p>
+            </div>
+            <div class="footer-col">
+                <h4>О нас</h4>
+                <a href="#about">О центре</a>
+                <a href="#directions">Направления</a>
+                <a href="#schedule">Расписание</a>
+                <a href="#news">Новости</a>
+            </div>
+            <div class="footer-col">
+                <h4>Присоединяйтесь</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Telegram</a>
+                <a href="#">YouTube</a>
+                <a href="#">VK</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>State College, 127700, Россия, Москва</p>
+                <p>Учебный центр высшего образования</p>
+                <p>Лицензия на образовательную деятельность №12345</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 State College. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
